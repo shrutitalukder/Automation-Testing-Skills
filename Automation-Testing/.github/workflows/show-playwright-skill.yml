@@ -1,0 +1,14 @@
+name: Show Playwright Skill
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  show-skill-file:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Display Playwright skill instructions
+        run: cat .github/skills/playwright-test-generator/SKILL.md

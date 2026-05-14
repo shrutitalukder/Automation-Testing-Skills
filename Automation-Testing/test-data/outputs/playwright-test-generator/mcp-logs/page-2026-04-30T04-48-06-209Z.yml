@@ -1,0 +1,7 @@
+- generic [active] [ref=e1]:
+  - heading "Scenario 1 - Ecommerce Test Script" [level=1] [ref=e2]
+  - paragraph [ref=e3]:
+    - text: Generated Playwright test saved to
+    - code [ref=e4]: testing-evidence/scenario-1-ecommerce/output.spec.ts
+    - text: .
+  - code [ref=e6]: "import { test, expect } from '@playwright/test'; test('scenario 1 - e-commerce product purchase', async ({ page }) => { await page.goto('https://www.saucedemo.com/'); await page.locator('[data-test=\"username\"]').fill('standard_user'); await page.locator('[data-test=\"password\"]').fill('secret_sauce'); await page.locator('[data-test=\"login-button\"]').click(); await expect(page.locator('[data-test=\"inventory-item\"]').first()).toBeVisible(); await page.locator('[data-test=\"add-to-cart-sauce-labs-backpack\"]').click(); await page.locator('[data-test=\"add-to-cart-sauce-labs-bike-light\"]').click(); await expect(page.locator('[data-test=\"shopping-cart-badge\"]')).toHaveText('2'); await page.locator('[data-test=\"shopping-cart-link\"]').click(); await expect(page.locator('[data-test=\"cart-list\"]')).toBeVisible(); await expect(page.locator('[data-test=\"cart-item\"]')).toHaveCount(2); await page.locator('[data-test=\"checkout\"]').click(); await expect(page.locator('[data-test=\"title\"]')).toHaveText('Checkout: Your Information'); });"

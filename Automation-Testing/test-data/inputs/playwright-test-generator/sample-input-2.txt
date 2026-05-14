@@ -1,0 +1,9 @@
+Scenario: Search and Add to Cart
+Steps:
+1. Navigate to https://www.saucedemo.com/ and login
+2. Add the 'Sauce Labs Backpack' to the cart
+3. Add the 'Sauce Labs Bike Light' to the cart
+4. Click on the shopping cart icon
+5. Verify both items are present in the cart
+6. Click 'Checkout'
+7. Verify you are on the checkout information page

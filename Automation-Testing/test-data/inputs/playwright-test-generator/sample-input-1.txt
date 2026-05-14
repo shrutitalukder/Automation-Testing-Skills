@@ -1,0 +1,8 @@
+Scenario: Successful Login to SauceDemo
+Steps:
+1. Navigate to https://www.saucedemo.com/
+2. Enter 'standard_user' in the username field
+3. Enter 'secret_sauce' in the password field
+4. Click the Login button
+5. Verify that the URL contains '/inventory.html'
+6. Verify that the product header 'Products' is visible
